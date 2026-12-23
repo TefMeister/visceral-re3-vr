@@ -9,6 +9,10 @@ REFramework VR. Work began on 2026-10-10. The first build, 0.1.0 (2026-10-11), i
 first [Village](https://github.com/TefMeister/visceral-re8-vr), then RE2, then this one. The download above is from
 before that.
 
+<!-- where it stands: copied by Lanes from the front page's row; change the row, not this line -->
+**Newest (2026-11-23):** The grenade launcher's drum opens and closes by hand: grab it and swing it round its hinge, a click at each end (build 32, not yet worn).
+<!-- /where it stands -->
+
 | Folder | What it holds |
 | --- | --- |
 | `dev-archive/native/` | the native plugin (`visceral_native.dll`), ported from RE2 with RE3's type names and weapon numbers |
