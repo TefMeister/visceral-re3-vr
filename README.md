@@ -5,6 +5,10 @@
 REFramework VR. Work began on 2026-10-10. The first build, 0.1.0 (2026-10-11), is on the
 [Releases page](https://github.com/TefMeister/visceral-re3-vr/releases).
 
+**Where it stands (2026-12-23): on hold.** Visceral starts again from the plain game, one Resident Evil at a time:
+first [Village](https://github.com/TefMeister/visceral-re8-vr), then RE2, then this one. The download above is from
+before that.
+
 | Folder | What it holds |
 | --- | --- |
 | `dev-archive/native/` | the native plugin (`visceral_native.dll`), ported from RE2 with RE3's type names and weapon numbers |
